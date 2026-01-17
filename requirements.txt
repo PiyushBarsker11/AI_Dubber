@@ -1,0 +1,30 @@
+# Video Processing
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+yt-dlp>=2023.12.30
+
+# Transcription
+openai-whisper>=20231117
+
+# RAG System
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# Translation & LLM
+openai>=1.12.0
+anthropic>=0.18.1
+
+# Voice Cloning
+elevenlabs>=1.0.0
+coqui-tts>=0.22.0
+
+# Database
+sqlalchemy>=2.0.25
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+numpy>=1.24.3
+pydub>=0.25.1
